@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime.Cr1s1OSH.js";var t=e(),n=`btn btn-sm btn-primary btn-soft`;function r({href:e,type:r=`button`,children:i,...a}){return e?(0,t.jsx)(`a`,{className:n,href:e,children:i}):(0,t.jsx)(`button`,{type:r,className:n,...a,children:i})}export{r as t};

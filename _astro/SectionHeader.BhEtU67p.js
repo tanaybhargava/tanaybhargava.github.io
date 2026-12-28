@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime.Cr1s1OSH.js";var t=e();function n({title:e,children:n}){return(0,t.jsxs)(`div`,{className:`mb-6 flex items-center justify-between gap-3`,children:[(0,t.jsx)(`h2`,{children:e}),n&&(0,t.jsx)(`div`,{className:`relative`,"data-print":`hide`,children:n})]})}export{n as t};
