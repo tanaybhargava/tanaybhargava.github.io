@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime.Cr1s1OSH.js";import{t}from"./links.DOZMoPGy.js";var n=e();function r({text:e}){return(0,n.jsx)(n.Fragment,{children:t(e).map((e,t)=>`href`in e?(0,n.jsx)(`a`,{className:`link link-primary`,href:e.href,...e.href.startsWith(`https://`)?{target:`_blank`,rel:`noopener noreferrer`}:{},children:e.text},t):e.text)})}export{r as t};
